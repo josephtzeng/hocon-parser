@@ -2,7 +2,6 @@ const ARGS_SPLIT_PATTERN  = /(%(?:\d+:)[a-z]|%[a-z])/;
 const ARG_FORMAT_PATTERN  = /%((\d+):)?([a-z])/;
 const no_util             = require ("util");
 const no_path             = require ("path");
-const no_url              = require ("url");
 const no_fs               = require ("fs");
 const no_os               = require ("os");
 const { TestFunc }        = require ("./setup/core/TestFunc");
@@ -109,7 +108,7 @@ test.startServer = function (root)
 
         async function handleRequest (req, res)
         {
-            var url   = no_url.parse (req.url, true);
+            var url   = _.parseUrl (req.url, true);
             var path  = root + no_path.join ("/", url.pathname);
             var error = url.query.error;
 

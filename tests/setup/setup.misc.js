@@ -36,7 +36,7 @@ test.func (test.func.only, "test.func.only")
     .should ("return the test function with the ONLY flag set")
     .given (myTest)
     .returns (expect.toBeInstanceOf (TestFunc))
-    .expecting ("result[ONLY] = true", (tf) => !!~no_util.format (tf).indexOf ("[Symbol(ONLY)]: true"))
+    .expecting ("result[ONLY] = true", (tf) => !!no_util.format (tf).match (/\[?Symbol\(ONLY\)\]?: true/))
 ;
 
 
@@ -44,5 +44,5 @@ test.func (test.feature.only, "test.feature.only")
     .should ("return the test function with the ONLY flag set")
     .given ("test a new feature")
     .returns (expect.toBeInstanceOf (TestFeature))
-    .expecting ("result[ONLY] = true", (tf) => !!~no_util.format (tf).indexOf ("[Symbol(ONLY)]: true"))
+    .expecting ("result[ONLY] = true", (tf) => !!no_util.format (tf).match (/\[?Symbol\(ONLY\)\]?: true/))
 ;
