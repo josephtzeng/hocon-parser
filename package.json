@@ -8,7 +8,7 @@
     "description": "A HOCON parser",
     "main": "lib/parser.js",
     "bin": {
-        "parse-hocon": "./bin/parse-hocon"
+        "parse-hocon": "bin/parse-hocon"
     },
     "scripts": {
         "lint": "eslint -c .eslint.config.cjs \"lib/*.js\" \"lib/**/*.js\" \"tests/*.js\" \"tests/**/*.js\"",
@@ -30,7 +30,7 @@
     ],
     "repository": {
         "type": "git",
-        "url": "https://github.com/josephtzeng/hocon-parser.git"
+        "url": "git+https://github.com/josephtzeng/hocon-parser.git"
     },
     "author": "Joseph Tzeng <joseph@pushcorn.com>",
     "license": "ISC",
