@@ -3,7 +3,7 @@
 [![Node version](https://img.shields.io/node/v/@pushcorn/hocon-parser.svg?style=flat)](http://nodejs.org/download/)
 [![Build Status](https://app.travis-ci.com/josephtzeng/hocon-parser.svg?token=FY7pjwZYEs24Q8LEXnEA&branch=master)](https://travis-ci.com/github/josephtzeng/hocon-parser)
 [![Coverage Status](https://coveralls.io/repos/github/josephtzeng/hocon-parser/badge.svg?branch=master)](https://coveralls.io/github/josephtzeng/hocon-parser?branch=master)
-[![install size](https://packagephobia.com/badge?p=@pushcorn/hocon-parser)](https://packagephobia.com/result?p=@pushcorn/hocon-parser)
+[![install size](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fpackagephobia.com%2Fv2%2Fapi.json%3Fp%3D%40pushcorn%2Fhocon-parser&query=install.pretty&label=install%20size&color=%239cca2c)](https://packagephobia.com/result?p=@pushcorn/hocon-parser)
 [![Known Vulnerabilities](https://snyk.io/test/github/josephtzeng/hocon-parser/badge.svg)](https://snyk.io/test/github/josephtzeng/hocon-parser)
 
 **hocon-parser** is a lightweight and extensible JavaScript parser for

@@ -9,10 +9,9 @@ branches:
 cache:
   directories:
   - node_modules
-before_install:
-- npm update
 install:
-- npm install
+  - npm ci
 script:
-- npm test
-- npm run coveralls
+  - npm test
+after_success:
+  - npm run coveralls
